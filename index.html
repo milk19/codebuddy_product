@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>直播复盘AI诊断报告</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang SC", "Microsoft YaHei", "Source Han Sans SC", "Noto Sans CJK SC", "WenQuanYi Micro Hei", sans-serif;
+            background-color: #F2F2F2;
+            color: #333333;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #FFFFFF;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+        .header {
+            background-color: #07C160;
+            color: #FFFFFF;
+            padding: 24px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+        .header p {
+            margin: 8px 0 0;
+            opacity: 0.8;
+            font-size: 14px;
+        }
+        .content {
+            padding: 24px;
+        }
+        .section {
+            margin-bottom: 28px;
+            border-bottom: 1px solid #F2F2F2;
+            padding-bottom: 28px;
+        }
+        .section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        h2 {
+            font-size: 20px;
+            color: #333;
+            border-left: 4px solid #07C160;
+            padding-left: 12px;
+            margin-bottom: 20px;
+        }
+        .summary-card {
+            background-color: #F7F7F7;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .summary-card p {
+            margin: 0;
+        }
+        .highlight {
+            color: #07C160;
+            font-weight: 600;
+        }
+        .problem {
+            color: #FA5151;
+            font-weight: 600;
+        }
+        code {
+            background-color: #F0F0F0;
+            padding: 3px 6px;
+            border-radius: 4px;
+            font-family: monospace;
+            font-size: 14px;
+        }
+        .diagnosis-card {
+            background: #FFF;
+            border: 1px solid #EAEAEA;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 16px;
+        }
+        .diagnosis-card h3 {
+            margin-top: 0;
+            font-size: 16px;
+            color: #555;
+        }
+        .ai-suggestion {
+            background-color: #E6F8EC;
+            border: 1px solid #B8E9C9;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        .ai-suggestion h3 {
+            color: #06A853;
+            font-size: 18px;
+            margin-top: 0;
+            margin-bottom: 12px;
+        }
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        li {
+            position: relative;
+            padding-left: 28px;
+            margin-bottom: 12px;
+        }
+        li::before {
+            content: '💡';
+            position: absolute;
+            left: 0;
+            top: 2px;
+            font-size: 18px;
+        }
+        .action-list li::before {
+            content: '✅';
+        }
+        .chatbot-prompt {
+            background-color: #F7F7F7;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            margin-top: 28px;
+        }
+        .chatbot-prompt h3 {
+            margin: 0 0 12px;
+            color: #555;
+        }
+        .chatbot-prompt p {
+            margin: 4px 0;
+            font-size: 14px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <h1>直播复盘AI诊断报告</h1>
+            <p>场次：10/18 孕妈精选·秋冬好物专场 | 时间：2025/10/18 20:25 - 00:29</p>
+        </header>
+
+        <div class="content">
+            <div class="section">
+                <h2>一、 整体表现总结</h2>
+                <div class="summary-card">
+                    <p>本次直播表现<span class="highlight">良好</span>。成功吸引了 <strong>11.7万</strong> 人次观看，最高在线人数达到 <strong>3203</strong>，说明直播间在"好内容"的<strong>流量获取</strong>方面具备较强吸引力。</p>
+                    <p style="margin-top: 10px;"><strong>核心待优化点：</strong> <span class="problem">流量承接与转化效率</span>。尤其在 <code>21:29</code> 流量达到顶峰时，订单转化未能同步放大，存在流量流失风险。</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>二、 关键环节诊断与建议</h2>
+                
+                <div class="diagnosis-card">
+                    <h3>环节1：【开场蓄力期 20:25 - 21:00】</h3>
+                    <p><strong>数据洞察：</strong> <code>20:25</code> 上架开场福利品后，在线人数平稳爬升，<span class="highlight">成功完成冷启动</span>。</p>
+                    <p><strong>诊断归因 (好内容-进房率):</strong> 开场福利品策略有效，吸引了第一波用户。</p>
+                    <div class="ai-suggestion">
+                        <h3>💡 AI行动建议</h3>
+                        <ul>
+                            <li><strong>【可复用策略】</strong>：继续使用"高性价比服饰"作为开场引流款。</li>
+                            <li><strong>【播前优化】</strong>：在直播预告中明确宣传"开场福利款"，提升开场流量峰值。</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="diagnosis-card">
+                    <h3>环节2：【流量高峰期 21:00 - 22:00】</h3>
+                    <p><strong>数据洞察：</strong> <code>21:29</code> 讲解《香梨干》时，在线人数达全场最高 <strong>3203</strong> 人。但随后人数<span class="problem">快速下滑</span>。</p>
+                    <p><strong>诊断归因 (好内容-有效观看 & 好货品-转化承接):</strong> "高性价比食品"是<span class="highlight">"流量密码"</span>，但高峰期的<span class="problem">"货品承接"出现问题</span>。</p>
+                    <div class="ai-suggestion">
+                        <h3>💡 AI行动建议</h3>
+                        <ul>
+                            <li><strong>【货品策略-"爆款连爆"】</strong>：当在线人数突破关键阈值（如3000人）时，立即上架另一款低决策成本的引流款，形成"爆款连击"。</li>
+                            <li><strong>【内容策略-"互动留人"】</strong>：在爆款讲解后，立即发起"抽奖"或"福袋"稳住即将离开的用户。</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="diagnosis-card">
+                    <h3>环节3：【平稳转化期 22:00 - 结束】</h3>
+                    <p><strong>数据洞察：</strong> <code>23:41 - 23:51</code> 讲解《孕妇精选专用湿厕纸》时，在线人数曲线相对平稳。</p>
+                    <p><strong>诊断归因 (好货品-精准转化 & 好服务-建立信任):</strong> 直播中后期是讲解"高客单价"或"功能型"商品，进行<span class="highlight">深度转化的黄金时期</span>。</p>
+                    <div class="ai-suggestion">
+                        <h3>💡 AI行动建议</h3>
+                        <ul>
+                            <li><strong>【利润款布局】</strong>：将高毛利、高客单价的"利润款"安排在直播中后期讲解。</li>
+                            <li><strong>【服务加分】</strong>：多通过评论区问答、展示商品细节、强调售后服务，沉淀忠实粉丝。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>三、 下次直播优化清单</h2>
+                <div class="ai-suggestion action-list">
+                    <ul>
+                        <li><strong>播前-选品：</strong>增加1-2款类似《香梨干》的"流量密码"型零食。</li>
+                        <li><strong>播前-预告：</strong>重点宣传"开场福利款"和"流量密码款"。</li>
+                        <li><strong>播中-策略：</strong>设计"流量高峰应对预案"：当在线人数 > 3000人时，立即启动"抽奖"+"爆款连爆"组合拳。</li>
+                        <li><strong>播后-复盘：</strong>分析本次高转化商品的评论区，挖掘用户需求，指导未来选品。</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="chatbot-prompt">
+                <h3>想了解更多？</h3>
+                <p>您可以点击报告中的具体建议，或直接向我提问，获取更详细的操作指导。</p>
+                <p>例如："如何设计一个'爆款连爆'的产品组合？"</p>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
